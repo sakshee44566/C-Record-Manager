@@ -1,0 +1,21 @@
+# Compiled executables
+*.exe
+record_manager
+
+# Object files
+*.o
+
+# Data files
+records.dat
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
